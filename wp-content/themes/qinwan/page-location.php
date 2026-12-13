@@ -32,7 +32,7 @@ $landmarks = array(
 <?php echo qinwan_pillar_bar( 'ownership' ); ?>
 
 <!-- SLIDE 13: THE GOLDEN TRIANGLE -->
-<section class="qw-section qw-surface-ivory" style="padding-top: calc(var(--qw-header-h) + 3rem);" aria-labelledby="loc-h1">
+<section class="qw-section qw-section--first qw-surface-ivory" aria-labelledby="loc-h1">
 	<div class="qw-container">
 		<div class="qw-section-head qw-section-head--split" data-reveal>
 			<div>

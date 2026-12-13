@@ -51,7 +51,7 @@ $units = array(
 <?php echo qinwan_pillar_bar( 'qinwan' ); ?>
 
 <!-- SLIDE 33: THE RESIDENCE COLLECTION -->
-<section class="qw-section qw-surface-ivory" style="padding-top: calc(var(--qw-header-h) + 3rem);" aria-labelledby="units-h1">
+<section class="qw-section qw-section--first qw-surface-ivory" aria-labelledby="units-h1">
 	<div class="qw-container">
 		<div class="qw-section-head qw-section-head--split" data-reveal>
 			<div>
@@ -109,7 +109,7 @@ $units = array(
 					Rich textures. Earthy palettes. Refined finishes. Materials selected for how they feel today, how they perform tomorrow, and how beautifully they age. A quiet celebration of craftsmanship.
 				</p>
 				<p class="qw-eyebrow" style="margin-top: 2rem;">Fittings &amp; Finishes From</p>
-				<div style="background: var(--qw-white); padding: 1.25rem; display: inline-block; border: 1px solid var(--qw-border-soft);">
+				<div class="qw-fitting-logo">
 					<?php echo qinwan_img( 'partners/tat-fittings.png', 'TAT architectural fittings and finishes partner', '', false, '220px' ); ?>
 				</div>
 			</div>

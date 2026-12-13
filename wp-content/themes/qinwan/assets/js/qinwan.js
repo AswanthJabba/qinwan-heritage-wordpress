@@ -182,6 +182,32 @@
     });
   });
 
+  // Chapter navigator scrollspy (Madinah and other long editorial pages)
+  const chapterLinks = Array.from(document.querySelectorAll('.qw-chapter-scroll a[href^="#"]'));
+  if (chapterLinks.length && 'IntersectionObserver' in window) {
+    const byId = new Map();
+    chapterLinks.forEach((a) => {
+      const target = document.getElementById(a.getAttribute('href').slice(1));
+      if (target) byId.set(target, a);
+    });
+    const spy = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const link = byId.get(entry.target);
+          if (!link) return;
+          chapterLinks.forEach((l) => l.classList.toggle('is-active', l === link));
+          const bar = link.parentElement;
+          if (bar && bar.scrollWidth > bar.clientWidth) {
+            bar.scrollTo({ left: link.offsetLeft - 24, behavior: 'smooth' });
+          }
+        });
+      },
+      { rootMargin: '-45% 0px -50% 0px' }
+    );
+    byId.forEach((_, section) => spy.observe(section));
+  }
+
   // Scroll Reveal Observer (immediately show above-the-fold items)
   const reveals = document.querySelectorAll('[data-reveal]');
   if ('IntersectionObserver' in window) {

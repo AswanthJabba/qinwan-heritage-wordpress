@@ -30,22 +30,23 @@ function qinwan_theme_setup(): void {
 add_action( 'after_setup_theme', 'qinwan_theme_setup' );
 
 /**
- * Enqueue Google Fonts (Cormorant Garamond, Jost, Amiri) and theme CSS/JS.
+ * Enqueue self-hosted brand fonts (Cormorant Garamond, Jost, Amiri) and theme CSS/JS.
+ * Fonts ship inside the theme: no third-party requests, faster first paint, GDPR-friendly.
  */
 function qinwan_enqueue_assets(): void {
+
 	wp_enqueue_style(
 		'qinwan-fonts',
-		'https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap',
+		qinwan_asset( 'css/fonts.css' ),
 		array(),
 		null
 	);
 
-	$css_file = get_template_directory() . '/assets/css/qinwan.css';
 	wp_enqueue_style(
 		'qinwan-style',
 		qinwan_asset( 'css/qinwan.css' ),
 		array( 'qinwan-fonts' ),
-		file_exists( $css_file ) ? (string) filemtime( $css_file ) : '1.0.0'
+		null
 	);
 
 	$js_file = get_template_directory() . '/assets/js/qinwan.js';
@@ -69,6 +70,36 @@ function qinwan_enqueue_assets(): void {
 	);
 }
 add_action( 'wp_enqueue_scripts', 'qinwan_enqueue_assets' );
+
+/**
+ * Preload the two above-the-fold font files so headings render without a swap flash.
+ */
+function qinwan_preload_fonts(): void {
+	$fonts = array( 'cormorant-garamond-latin-300-normal.woff2', 'jost-latin-300-normal.woff2' );
+	foreach ( $fonts as $font ) {
+		printf(
+			'<link rel="preload" href="%s" as="font" type="font/woff2" crossorigin />' . "\n",
+			esc_url( get_template_directory_uri() . '/assets/fonts/' . $font )
+		);
+	}
+}
+add_action( 'wp_head', 'qinwan_preload_fonts', 1 );
+
+/**
+ * Drop WordPress block-library CSS and emoji scripts: the theme does not use them (speed).
+ */
+function qinwan_trim_core_assets(): void {
+	if ( is_admin() ) {
+		return;
+	}
+	wp_dequeue_style( 'wp-block-library' );
+	wp_dequeue_style( 'wp-block-library-theme' );
+	wp_dequeue_style( 'global-styles' );
+	wp_dequeue_style( 'classic-theme-styles' );
+}
+add_action( 'wp_enqueue_scripts', 'qinwan_trim_core_assets', 100 );
+remove_action( 'wp_head', 'print_emoji_detection_script', 7 );
+remove_action( 'wp_print_styles', 'print_emoji_styles' );
 
 /**
  * Register Reservation & Consultation Inquiries custom post type for wp-admin visibility.

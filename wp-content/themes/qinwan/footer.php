@@ -13,11 +13,11 @@ defined( 'ABSPATH' ) || exit;
 	<div class="qw-container">
 		<div class="qw-footer-top">
 			<div class="qw-footer-brand">
-				<img src="<?php echo esc_url( qinwan_asset( 'images/logo-qinwan-white.png' ) ); ?>"
+				<img src="<?php echo esc_url( qinwan_asset( 'images/logo-qinwan-white-sm.png' ) ); ?>"
 				     alt="Qinwan Signature Heritage Residences"
 				     class="qw-footer-logo"
-				     width="112"
-				     height="152"
+				     width="147"
+				     height="200"
 				     loading="lazy" />
 				<p class="qw-footer-tagline">
 					A Place in Madinah.<br />
@@ -80,7 +80,7 @@ defined( 'ABSPATH' ) || exit;
 		<div class="qw-modal-head">
 			<p class="qw-eyebrow">Private Registration</p>
 			<h2 id="qw-reserve-title" class="qw-h2">Reserve Your Place in <em>Madinah</em>.</h2>
-			<p class="qw-small">20% upon booking &middot; Delivery 2030 &middot; Freehold inside REGA-approved zone.</p>
+			<p class="qw-small">20% upon booking &middot; Delivery 2030 &middot; Freehold inside a REGA-approved zone.</p>
 		</div>
 
 		<form class="qw-form" id="qw-reserve-form" data-qinwan-form>
@@ -124,6 +124,7 @@ defined( 'ABSPATH' ) || exit;
 			<button type="submit" class="qw-btn qw-btn--olive qw-btn--full">
 				<span class="qw-btn-label">Request Priority Reservation</span>
 			</button>
+			<p class="qw-form-note">Submissions go directly to the Qinwan advisory desk.</p>
 			<div class="qw-form-status" role="status" aria-live="polite"></div>
 		</form>
 	</div>

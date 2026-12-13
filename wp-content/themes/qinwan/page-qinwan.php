@@ -13,7 +13,7 @@ get_header();
 <?php echo qinwan_pillar_bar( 'qinwan' ); ?>
 
 <!-- SLIDE 12: CLUSTERS OF DATES, WITHIN REACH -->
-<section class="qw-section qw-surface-ivory" style="padding-top: calc(var(--qw-header-h) + 2.5rem);" aria-labelledby="qinwan-h1">
+<section class="qw-section qw-section--first qw-surface-ivory" aria-labelledby="qinwan-h1">
 	<div class="qw-container">
 		<div class="qw-photo-frame" style="aspect-ratio: 16 / 8; margin-bottom: clamp(2.5rem, 5vw, 4rem);" data-reveal>
 			<?php echo qinwan_img( 'qinwan-dates-cluster.jpg', 'Golden clusters of ripe dates hanging from a Madinah date palm', '', true, '100vw' ); ?>
@@ -37,7 +37,7 @@ get_header();
 				<p class="qw-small" style="font-style: italic; margin-bottom: 0.4rem;">
 					And out of the date palm and its sprouts come forth clusters of dates hanging low within reach.
 				</p>
-				<p class="qw-eyebrow" style="margin-bottom: 1.5rem;">Surah Al-An’am, 6:99</p>
+				<p class="qw-eyebrow qw-eyebrow--plain" style="margin-bottom: 1.5rem;">Surah Al-An’am, 6:99</p>
 				<p class="qw-lead">
 					Named after the abundant clusters of dates borne by the palm tree, a symbol of abundance, generosity, and life in Madinah. Inspired by these roots, Qinwan is a collection of signature residences created to give generations a place of their own in the city they love.
 				</p>
@@ -151,7 +151,7 @@ get_header();
 <section class="qw-section qw-surface-linen" aria-labelledby="qinwan-then-now-h">
 	<div class="qw-container">
 		<div style="text-align: center; max-width: 640px; margin-inline: auto; margin-bottom: 3rem;" data-reveal>
-			<p class="qw-eyebrow">Heritage Reinterpreted</p>
+			<p class="qw-eyebrow qw-eyebrow--center">Heritage Reinterpreted</p>
 			<h2 id="qinwan-then-now-h" class="qw-display">
 				<em>The Art of Remembering.</em><br />
 				The Beauty of Reinvention.
