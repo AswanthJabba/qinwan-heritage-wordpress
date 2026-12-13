@@ -13,10 +13,10 @@ get_header();
 <?php echo qinwan_pillar_bar( 'ownership' ); ?>
 
 <!-- SLIDE 40: RETIREMENT IN MADINAH -->
-<section class="qw-section qw-surface-ivory" style="padding-top: calc(var(--qw-header-h) + 3rem);" aria-labelledby="own-h1">
+<section class="qw-section qw-section--first qw-surface-ivory" aria-labelledby="own-h1">
 	<div class="qw-container">
 		<div style="text-align: center; max-width: 680px; margin-inline: auto; margin-bottom: 2.5rem;" data-reveal>
-			<p class="qw-eyebrow">Retirement &amp; Belonging in Madinah</p>
+			<p class="qw-eyebrow qw-eyebrow--center">Retirement &amp; Belonging in Madinah</p>
 			<h1 id="own-h1" class="qw-display">
 				When Time<br />
 				<em>Becomes a Blessing.</em>

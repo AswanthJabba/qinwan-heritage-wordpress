@@ -13,11 +13,10 @@ $is_hero_overlay = is_front_page();
 <head>
 	<meta charset="<?php bloginfo( 'charset' ); ?>" />
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-	<link rel="preconnect" href="https://fonts.googleapis.com" />
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 	<?php wp_head(); ?>
 </head>
 <body <?php body_class( $is_hero_overlay ? 'qw-page-home' : 'qw-page-interior' ); ?>>
+<script>document.body.classList.add('qw-js');</script>
 <?php wp_body_open(); ?>
 
 <a class="qw-skip-link" href="#qw-main"><?php esc_html_e( 'Skip to content', 'qinwan' ); ?></a>
@@ -25,11 +24,11 @@ $is_hero_overlay = is_front_page();
 <header class="qw-header <?php echo $is_hero_overlay ? 'qw-header--hero' : 'qw-header--solid'; ?>" id="qw-header" data-header>
 	<div class="qw-header-inner">
 		<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="qw-brand" aria-label="<?php esc_attr_e( 'Qinwan Signature Heritage Residences Home', 'qinwan' ); ?>">
-			<img src="<?php echo esc_url( qinwan_asset( 'images/logo-qinwan-gold.png' ) ); ?>"
+			<img src="<?php echo esc_url( qinwan_asset( 'images/logo-qinwan-gold-sm.png' ) ); ?>"
 			     alt="Qinwan — Signature Heritage Residences"
 			     class="qw-brand-logo"
-			     width="160"
-			     height="71" />
+			     width="269"
+			     height="120" />
 		</a>
 
 		<nav class="qw-desktop-nav" aria-label="<?php esc_attr_e( 'Primary Navigation', 'qinwan' ); ?>">
@@ -75,11 +74,11 @@ $is_hero_overlay = is_front_page();
 
 <div class="qw-mobile-drawer qw-weave-bg" id="qw-mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="<?php esc_attr_e( 'Site Navigation', 'qinwan' ); ?>">
 	<div class="qw-drawer-top">
-		<img src="<?php echo esc_url( qinwan_asset( 'images/logo-qinwan-white.png' ) ); ?>"
+		<img src="<?php echo esc_url( qinwan_asset( 'images/logo-qinwan-white-sm.png' ) ); ?>"
 		     alt="Qinwan"
 		     class="qw-drawer-logo"
-		     width="96"
-		     height="130" />
+		     width="147"
+		     height="200" />
 		<button type="button" class="qw-drawer-close" id="qw-drawer-close" aria-label="<?php esc_attr_e( 'Close Navigation Menu', 'qinwan' ); ?>">
 			<span aria-hidden="true">&times;</span>
 		</button>

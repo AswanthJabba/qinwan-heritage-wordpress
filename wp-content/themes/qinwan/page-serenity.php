@@ -13,7 +13,7 @@ get_header();
 <?php echo qinwan_pillar_bar( 'qinwan' ); ?>
 
 <!-- SLIDE 26: LEAVE THE WORLD OUTSIDE -->
-<section class="qw-section qw-surface-ivory" style="padding-top: calc(var(--qw-header-h) + 3rem);" aria-labelledby="serenity-h1">
+<section class="qw-section qw-section--first qw-surface-ivory" aria-labelledby="serenity-h1">
 	<div class="qw-container">
 		<div class="qw-split">
 			<div class="qw-split-copy" data-reveal>

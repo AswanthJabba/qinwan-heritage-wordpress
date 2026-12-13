@@ -111,7 +111,17 @@ function qinwan_serve_ai_seo_endpoints(): void {
 		exit;
 	}
 }
-add_action( 'template_redirect', 'qinwan_serve_ai_seo_endpoints' );
+add_action( 'template_redirect', 'qinwan_serve_ai_seo_endpoints', 1 );
+
+/**
+ * Keep /llms.txt, /llms-full.txt and /sitemap.xml at their exact URLs (no trailing-slash 301).
+ */
+add_filter(
+	'redirect_canonical',
+	function ( $redirect_url ) {
+		return get_query_var( 'qinwan_ai_endpoint' ) ? false : $redirect_url;
+	}
+);
 
 /**
  * Filter robots.txt to explicitly permit Googlebot and AI Discovery Crawlers and advertise sitemap + llms.txt.

@@ -34,7 +34,7 @@ get_header();
 	<div class="qw-bleed-scrim qw-bleed-scrim--top"></div>
 	<div class="qw-container qw-bleed-content" style="padding-top: clamp(2.5rem, 6vw, 4.5rem);">
 		<div style="max-width: 680px; margin-inline: auto; text-align: center;">
-			<p class="qw-eyebrow qw-eyebrow--light">Madinah, A City Unlike Any Other</p>
+			<p class="qw-eyebrow qw-eyebrow--center qw-eyebrow--light">Madinah, A City Unlike Any Other</p>
 			<h1 id="madinah-h1" class="qw-display qw-display--light">
 				There are places you visit.<br />
 				<em>And places your soul longs for.</em>
@@ -166,7 +166,7 @@ get_header();
 			</div>
 			<div style="text-align: right;">
 				<p class="qw-arabic qw-arabic--light" style="font-size: clamp(2.2rem, 4vw, 3.25rem); margin: 0;">يَثْرِب</p>
-				<p class="qw-eyebrow qw-eyebrow--light" style="margin: 0.25rem 0 0;">Yathrib</p>
+				<p class="qw-eyebrow qw-eyebrow--light qw-eyebrow--plain" style="margin: 0.25rem 0 0; justify-content: flex-end;">Yathrib</p>
 			</div>
 		</div>
 
@@ -249,7 +249,7 @@ get_header();
 <section id="discover-madinah" class="qw-section qw-surface-ivory" aria-labelledby="madinah-discover-h">
 	<div class="qw-container">
 		<div style="text-align: center; max-width: 620px; margin-inline: auto; margin-bottom: clamp(2.5rem, 5vw, 4rem);" data-reveal>
-			<p class="qw-eyebrow">Discover Madinah</p>
+			<p class="qw-eyebrow qw-eyebrow--center">Discover Madinah</p>
 			<h2 id="madinah-discover-h" class="qw-display">
 				A City You Can Never <em>Finish Discovering.</em>
 			</h2>
@@ -322,7 +322,7 @@ get_header();
 			</p>
 		</div>
 	</div>
-	<div class="qw-photo-frame" style="aspect-ratio: 16 / 8; max-height: 580px;" data-reveal>
+	<div class="qw-photo-frame qw-uhud-photo" data-reveal>
 		<?php echo qinwan_img( 'madinah-uhud-mountain.jpg', 'Golden morning sunlight illuminating the rugged cliffs of Mount Uhud in Madinah', '', false, '100vw' ); ?>
 	</div>
 </section>
