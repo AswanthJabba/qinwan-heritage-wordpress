@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qinwan Signature Heritage Residences — WordPress Live Launcher</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root { --ivory:#FBF9F5; --linen:#F6F2EA; --olive:#33372F; --gold:#9A6B3C; --muted:#6B6253; --border:#D8CCBA; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Jost",sans-serif; background:var(--ivory); color:var(--olive); line-height:1.7; padding:3rem 1.5rem; }
+    .wrap { max-width:960px; margin:0 auto; }
+    .eyebrow { font-size:0.7rem; letter-spacing:0.22em; text-transform:uppercase; color:var(--gold); margin:0 0 0.75rem; }
+    h1 { font-family:"Cormorant Garamond",serif; font-weight:400; font-size:clamp(2.2rem,5vw,3.5rem); line-height:1.1; margin:0 0 1rem; }
+    h1 em { color:var(--gold); font-style:italic; }
+    p { color:var(--muted); max-width:56ch; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1.25rem; margin:2.25rem 0; }
+    .card { background:#fff; border:1px solid var(--border); padding:1.75rem; display:flex; flex-direction:column; gap:0.75rem; }
+    .btn { display:inline-block; text-align:center; padding:0.85rem 1.4rem; background:var(--olive); color:var(--ivory); text-decoration:none; font-size:0.72rem; letter-spacing:0.18em; text-transform:uppercase; margin-top:auto; }
+    .btn--gold { background:var(--gold); }
+    .shot { width:100%; border:1px solid var(--border); margin-top:1.5rem; display:block; }
+    code { background:var(--linen); padding:0.15rem 0.45rem; border-radius:2px; font-size:0.85em; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <p class="eyebrow">Qinwan Signature Heritage Residences &middot; Madinah</p>
+    <h1>WordPress Contest <em>Deployment Hub</em></h1>
+    <p>Launch the live WordPress site directly in your browser via WordPress Playground (no local setup required), access <code>/wp-admin/</code> with username <code>admin</code> and password <code>admin</code>, or download the self-provisioning WordPress theme package for any live server.</p>
+
+    <div class="cards">
+      <div class="card">
+        <span class="eyebrow">Live WordPress Site</span>
+        <h2 style="font-family:'Cormorant Garamond',serif;font-weight:400;margin:0;">Open Live Website</h2>
+        <p style="font-size:0.875rem;margin:0;">Boots WordPress 6.x + PHP 8.3 with the Qinwan Heritage theme, all 8 pages, menus, SEO schema, and <code>/llms.txt</code>.</p>
+        <a class="btn" href="https://playground.wordpress.net/?blueprint-url=https://aswanthjabba.github.io/qinwan-heritage-wordpress/blueprint.json">Launch Live WordPress &rarr;</a>
+      </div>
+
+      <div class="card">
+        <span class="eyebrow">WordPress Admin</span>
+        <h2 style="font-family:'Cormorant Garamond',serif;font-weight:400;margin:0;">WP Admin Dashboard</h2>
+        <p style="font-size:0.875rem;margin:0;">Log in with username <code>admin</code> and password <code>admin</code> to edit pages, SEO meta boxes, menus, and view reservation inquiries.</p>
+        <a class="btn btn--gold" href="https://playground.wordpress.net/?blueprint-url=https://aswanthjabba.github.io/qinwan-heritage-wordpress/blueprint-admin.json">Open WP Admin &rarr;</a>
+      </div>
+
+      <div class="card">
+        <span class="eyebrow">Self-Hosted Package</span>
+        <h2 style="font-family:'Cormorant Garamond',serif;font-weight:400;margin:0;">Download Theme ZIP</h2>
+        <p style="font-size:0.875rem;margin:0;">Upload via <em>Appearance &rarr; Themes &rarr; Add New</em> on any WordPress server. Auto-creates all pages, navigation menu, and inquiry CPT.</p>
+        <a class="btn" href="./qinwan.zip" download="qinwan.zip">Download qinwan.zip &darr;</a>
+      </div>
+    </div>
+
+    <img class="shot" src="./homepage-screenshot.png" alt="Qinwan WordPress Homepage Screenshot" />
+  </div>
+</body>
+</html>
